@@ -2,7 +2,7 @@ import React from 'react'
 
 function page() {
   return (
-    <div >About Us</div>
+    <div className='bg-blue-600'>About Us</div>
   )
 }
 
